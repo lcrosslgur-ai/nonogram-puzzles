@@ -1076,5 +1076,232 @@ B.......B.
 .........................
 .........................
 `)
+    },
+
+    // ============================================
+    // KOREA (15 Puzzles)
+    // ============================================
+    // 5x5
+    {
+        id: '5_k1', category: 'Korea', size: 5, name: 'Taegeuk', grid: createGrid(5, { 'R': C.r, 'B': C.b }, `
+..R..
+.RRR.
+RRBRR
+.BBB.
+..B..
+`)
+    },
+    {
+        id: '5_k2', category: 'Korea', size: 5, name: 'Kimchi', grid: createGrid(5, { 'R': '#e84118', 'G': '#27ae60' }, `
+.GGG.
+GRRRG
+GRRRG
+GRRRG
+.GGG.
+`)
+    },
+    {
+        id: '5_k3', category: 'Korea', size: 5, name: 'Hanbok', grid: createGrid(5, { 'P': C.pk, 'R': C.r }, `
+..P..
+.PPP.
+RRRRR
+.RRR.
+R...R
+`)
+    },
+    {
+        id: '5_k4', category: 'Korea', size: 5, name: 'Bibimbap', grid: createGrid(5, { 'Y': C.y, 'R': C.r, 'G': C.g }, `
+YYYYY
+YRGRY
+YGRGY
+YRGRY
+YYYYY
+`)
+    },
+    {
+        id: '5_k5', category: 'Korea', size: 5, name: 'Drum', grid: createGrid(5, { 'R': C.r, 'B': C.br }, `
+.BBB.
+BRRRB
+BRRRB
+BRRRB
+.BBB.
+`)
+    },
+    // 10x10
+    {
+        id: '10_k1', category: 'Korea', size: 10, name: 'Hanok Roof', grid: createGrid(10, { 'B': '#5d4037', 'R': '#c0392b', 'G': '#7f8c8d' }, `
+.....RR...
+....RRRR..
+...RRRRRR.
+..RRRRRRRR
+.BBBBBBBB.
+BBBBBBBBBB
+GGGGGGGGGG
+.GG....GG.
+.GG....GG.
+.GG....GG.
+`)
+    },
+    {
+        id: '10_k2', category: 'Korea', size: 10, name: 'Mugunghwa', grid: createGrid(10, { 'P': '#fd79a8', 'Y': C.y, 'G': '#27ae60' }, `
+...P..P...
+..PPP.PPP.
+.PP.YYY.PP
+.PP.YYY.PP
+..PPPPPP..
+...PPPP...
+....GG....
+....GG....
+...GGGG...
+..GG..GG..
+`)
+    },
+    {
+        id: '10_k3', category: 'Korea', size: 10, name: 'Bulgogi', grid: createGrid(10, { 'B': '#8d6e63', 'R': '#e84118', 'G': '#27ae60' }, `
+..........
+..BBBBBB..
+.BBBBBBB..
+.BBBBBBB..
+BBBBBBBBBB
+BBBBBBBBBB
+.RRRRRRR..
+..GGGGG...
+...GGG....
+..........
+`)
+    },
+    {
+        id: '10_k4', category: 'Korea', size: 10, name: 'Janggu', grid: createGrid(10, { 'R': C.r, 'B': C.br, 'Y': C.y }, `
+..RRRRRR..
+.RRRRRRRR.
+RRRRRRRRRR
+BBBBBBBBBB
+YYYYYYYY..
+YYYYYYYY..
+BBBBBBBBBB
+RRRRRRRRRR
+.RRRRRRRR.
+..RRRRRR..
+`)
+    },
+    {
+        id: '10_k5', category: 'Korea', size: 10, name: 'Gat (Hat)', grid: createGrid(10, { 'K': C.k, 'B': '#2c3e50' }, `
+..KKKKKK..
+.KKKKKKKK.
+KKKKKKKKKK
+KKKKKKKKKK
+..KKKKKK..
+...KKKK...
+...BBBB...
+..BBBBBB..
+.BBBBBBBB.
+BBBBBBBBBB
+`)
+    },
+    // 15x15
+    {
+        id: '15_k1', category: 'Korea', size: 15, name: 'Taegeukgi', grid: createGrid(15, { 'R': C.r, 'B': C.b, 'W': C.w, 'K': C.k }, `
+WWWWWWWWWWWWWWW
+WWWWWWWWWWWWWWW
+WWWWWRRRRWWWWWW
+WWWWRRRRRRWWWWW
+WWWRRRRBBRRWWWW
+WWWRRRBBBBRWWWW
+WWWRRRBBBBRRWWW
+WWWWRRBBBBRWWWW
+WWWWWRRBBRRWWWW
+WWWWWWRRRRWWWWW
+WWWWWWWRRWWWWWW
+WWWWWWWWWWWWWWW
+WWWWWWWWWWWWWWW
+WWWWWWWWWWWWWWW
+WWWWWWWWWWWWWWW
+`)
+    },
+    {
+        id: '15_k2', category: 'Korea', size: 15, name: 'Hanbok Girl', grid: createGrid(15, { 'P': C.pk, 'R': C.r, 'Y': C.y, 'K': C.k }, `
+......YYY......
+.....YYYYY.....
+.....Y.K.Y.....
+.....YYYYY.....
+......YYY......
+.....PPPPP.....
+....PPPPPPP....
+....PPPPPPP....
+.....PPPPP.....
+....RRRRRRR....
+...RRRRRRRRR...
+..RRRRRRRRRRR..
+..RRRRRRRRRRR..
+..RRR.....RRR..
+..RRR.....RRR..
+`)
+    },
+    {
+        id: '15_k3', category: 'Korea', size: 15, name: 'Bukhansan', grid: createGrid(15, { 'G': '#7f8c8d', 'D': '#34495e', 'T': '#27ae60', 'S': C.b }, `
+SSSSSSSSSSSSSSS
+SSSSSSSSSSSSSSS
+SSSSS..D..SSSSS
+SSSS..DDD..SSSS
+SSS..DDDDD..SSS
+SS..DDDDDDD..SS
+S..DDDDDDDDD..S
+...DDDDDDDDD...
+..GGGGGGGGGGG..
+.GGGGGGGGGGGGG.
+GGGGGGGGGGGGGGG
+TTTTTTTTTTTTTTT
+TTTTTTTTTTTTTTT
+TTTTTTTTTTTTTTT
+TTTTTTTTTTTTTTT
+`)
+    },
+    {
+        id: '20_k1', category: 'Korea', size: 20, name: 'Gyeongbokgung', grid: createGrid(20, { 'R': '#c0392b', 'B': '#5d4037', 'G': '#7f8c8d', 'Y': C.y }, `
+....................
+........RR..........
+.......RRRR.........
+......RRRRRR........
+.....RRRRRRRR.......
+....RRRRRRRRRR......
+...RRRRRRRRRRRR.....
+..RRRRRRRRRRRRRR....
+.BBBBBBBBBBBBBBBB...
+BBBBBBBBBBBBBBBBBB..
+GGGGGGGGGGGGGGGGGG..
+GGG..GGG..GGG..GGG..
+GGG..GGG..GGG..GGG..
+GGG..GGG..GGG..GGG..
+GGG..GGG..GGG..GGG..
+GGG..GGG..GGG..GGG..
+GGGGGGGGGGGGGGGGGG..
+GGGGGGGGGGGGGGGGGG..
+....................
+....................
+`)
+    },
+    {
+        id: '20_k2', category: 'Korea', size: 20, name: 'Samulnori', grid: createGrid(20, { 'R': C.r, 'Y': C.y, 'B': C.br, 'G': '#27ae60', 'K': C.k }, `
+....................
+....RRRRRRRRRR......
+...RRRRRRRRRRRR.....
+..RRRRRRRRRRRRRR....
+..RRRRRRRRRRRRRR....
+...RRRRRRRRRRRR.....
+....RRRRRRRRRR......
+....................
+.....YYYYYYYYYY.....
+....YYYYYYYYYY......
+....YYYYYYYYYY......
+.....YYYYYYYYYY.....
+....................
+......BBBBBBBB......
+.....BBBBBBBBBB.....
+....BBBBBBBBBBBB....
+....BBBBBBBBBBBB....
+.....BBBBBBBBBB.....
+......BBBBBBBB......
+....................
+`)
     }
 ];
